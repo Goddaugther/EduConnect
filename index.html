@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduConnect helps students discover learning support and organize their study time.">
+  <title>EduConnect | Learn with direction</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="EduConnect home"><img src="images/logo.svg" alt=""><span>Edu<b>Connect</b><small>FIND • PLAN • SUCCEED</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Main navigation">
+      <a class="current" href="index.html">Home</a><a href="#problem">The Problem</a><a href="#resources">Study Resources</a><a href="#planner">Study Planner</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-backdrop"></div>
+    <div class="container hero-content">
+      <span class="pill">A STUDENT SUPPORT PROJECT • HUYE, RWANDA</span>
+      <h1>Make learning easier.<br><em>One step at a time.</em></h1>
+      <p>EduConnect is a simple student support website that brings study guidance, useful learning links and a personal study planner together in one place.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#resources">Explore resources <span>→</span></a><a class="button button-ghost" href="#planner">Plan my study</a></div>
+    </div>
+  </section>
+
+  <section class="impact-strip">
+    <div class="container impact-grid">
+      <div><strong>01</strong><span>Find learning support</span></div><div><strong>02</strong><span>Organize your time</span></div><div><strong>03</strong><span>Build good habits</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="problem">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">THE REAL-WORLD CHALLENGE</p>
+        <h2>Learning information can be difficult to organize.</h2>
+        <p class="body-copy">Students may receive notes, useful links, revision advice and announcements through different channels. When information is scattered, it can take extra time to find the right material and plan what to study next.</p>
+        <p class="body-copy">EduConnect proposes a simple starting point: a searchable collection of study-support links and a personal planner that helps learners organize their revision.</p>
+        <a class="text-link" href="#resources">See how the solution works →</a>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">⌕</div><h3>One place to start</h3>
+        <p>Search learning topics, filter support materials by subject, and make a small study plan for the week.</p>
+        <div class="mini-tags"><span>Search</span><span>Study tips</span><span>Planner</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="resources">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">STUDY SUPPORT DIRECTORY</p><h2>Find a place to begin</h2><p class="body-copy">Search the sample study-support directory by keyword or choose a subject. Links open trusted learning platforms in a new tab.</p></div>
+      <div class="resource-tools">
+        <label class="sr-only" for="resourceSearch">Search resources</label><input id="resourceSearch" type="search" placeholder="Search a subject or topic..." autocomplete="off">
+        <label class="sr-only" for="subjectFilter">Filter by subject</label><select id="subjectFilter"><option value="all">All subjects</option><option value="math">Mathematics</option><option value="science">Science</option><option value="technology">Technology</option><option value="languages">Languages</option><option value="study">Study skills</option></select>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">Showing all resources</p>
+      <div class="resource-grid" id="resourceGrid">
+        <article class="resource-card" data-subject="math" data-search="mathematics algebra geometry khan academy math"><span class="resource-label">MATHEMATICS</span><div class="resource-symbol">∑</div><h3>Mathematics practice</h3><p>Practice core mathematics topics and learn at your own pace.</p><a href="https://www.khanacademy.org/math" target="_blank" rel="noopener">Visit Khan Academy →</a></article>
+        <article class="resource-card" data-subject="science" data-search="science biology chemistry physics khan academy"><span class="resource-label">SCIENCE</span><div class="resource-symbol">⚗</div><h3>Science learning</h3><p>Explore science explanations, exercises and learning videos.</p><a href="https://www.khanacademy.org/science" target="_blank" rel="noopener">Explore science →</a></article>
+        <article class="resource-card" data-subject="technology" data-search="technology computer programming coding html css javascript mdn"><span class="resource-label">TECHNOLOGY</span><div class="resource-symbol">⌘</div><h3>Web development basics</h3><p>Read documentation about HTML, CSS and JavaScript.</p><a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener">Visit MDN Learn →</a></article>
+        <article class="resource-card" data-subject="languages" data-search="languages english reading writing vocabulary british council"><span class="resource-label">LANGUAGES</span><div class="resource-symbol">Aa</div><h3>English practice</h3><p>Improve reading, listening, grammar and vocabulary.</p><a href="https://learnenglish.britishcouncil.org/" target="_blank" rel="noopener">Practice English →</a></article>
+        <article class="resource-card" data-subject="study" data-search="study skills revision learning techniques time management"><span class="resource-label">STUDY SKILLS</span><div class="resource-symbol">✓</div><h3>Study techniques</h3><p>Explore practical advice for revision and independent learning.</p><a href="https://www.open.edu/openlearn/education-development" target="_blank" rel="noopener">Explore study support →</a></article>
+        <article class="resource-card" data-subject="technology" data-search="digital skills computer literacy online learning skills"><span class="resource-label">DIGITAL SKILLS</span><div class="resource-symbol">◎</div><h3>Digital learning</h3><p>Build confidence using digital tools for learning and research.</p><a href="https://edu.google.com/intl/ALL_us/learning-center/" target="_blank" rel="noopener">Visit Learning Center →</a></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No resources match your search. Try another keyword or subject.</p>
+      <p class="disclaimer">Resource links lead to external websites. EduConnect does not own or control their content.</p>
+    </div>
+  </section>
+
+  <section class="section" id="planner">
+    <div class="container planner-layout">
+      <div><p class="eyebrow">YOUR PERSONAL STUDY PLAN</p><h2>Turn your goals into small tasks.</h2><p class="body-copy">Add a topic you want to study, choose a date and keep track of your progress. Your tasks are saved in this browser using local storage.</p>
+        <ul class="check-list"><li>Write a clear study task.</li><li>Choose a date to work on it.</li><li>Mark it complete when you finish.</li></ul>
+      </div>
+      <div class="planner-card">
+        <h3>My study planner</h3>
+        <form id="taskForm" class="task-form">
+          <label for="taskTitle">Study task</label><input id="taskTitle" type="text" maxlength="80" placeholder="e.g. Revise algebra exercises" required>
+          <label for="taskDate">Study date</label><input id="taskDate" type="date" required>
+          <button class="button button-primary full-width" type="submit">Add to my plan +</button>
+        </form>
+        <div class="task-summary"><span id="taskTotal">0 tasks</span><button type="button" class="clear-button" id="clearCompleted">Clear completed</button></div>
+        <ul class="task-list" id="taskList" aria-live="polite"><li class="task-empty">Your study tasks will appear here.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">STUDY SMARTER</p><h2>Three habits to try this week</h2></div>
+      <div class="tips-grid"><article class="tip"><b>01</b><h3>Set a clear goal</h3><p>Decide exactly what you want to understand before you start studying.</p></article><article class="tip"><b>02</b><h3>Use short sessions</h3><p>Study with focus, take short breaks and return to the task.</p></article><article class="tip"><b>03</b><h3>Review regularly</h3><p>Revisit previous topics and test yourself instead of only rereading notes.</p></article></div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="container contact-layout">
+      <div><p class="eyebrow">FEEDBACK & CONTACT</p><h2>Help make this project better.</h2><p class="body-copy">Share a suggestion about the website or the kind of study support students need. This prototype validates the form and displays a confirmation; it does not send data to a server.</p><div class="contact-note"><b>Project:</b> EduConnect<br><b>Location focus:</b> Huye District, Rwanda<br><b>Project type:</b> DTS individual web development assignment</div></div>
+      <form id="feedbackForm" class="feedback-form" novalidate>
+        <label for="visitorName">Your name</label><input id="visitorName" name="visitorName" type="text" required minlength="2" placeholder="Enter your name">
+        <label for="visitorEmail">Email address</label><input id="visitorEmail" name="visitorEmail" type="email" required placeholder="name@example.com">
+        <label for="feedbackMessage">Your suggestion</label><textarea id="feedbackMessage" name="feedbackMessage" rows="4" required minlength="10" placeholder="Tell us what could be improved..."></textarea>
+        <button class="button button-primary full-width" type="submit">Submit feedback</button><p id="feedbackStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html"><img src="images/logo.svg" alt=""><span>Edu<b>Connect</b><small>FIND • PLAN • SUCCEED</small></span></a><p>A student support prototype built with HTML5, CSS3 and JavaScript.</p><a href="#top" class="back-top">Back to top ↑</a></div><div class="footer-bottom">DTS-HUYE CAMPUS | WEB DEVELOPMENT FINAL PROJECT • 2026</div></footer>
+</body></html>
